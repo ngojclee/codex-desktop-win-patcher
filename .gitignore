@@ -1,0 +1,29 @@
+# Ignore everything by default. This repo is meant to publish patcher source
+# only, never copied app files or local Codex data.
+*
+
+!.gitignore
+!README.md
+!HANDOFF.md
+!Repatch-Codex.cmd
+!patch-codex-desktop-recent-window.ps1
+!patch_codex_asar_recent_window.py
+!patch_codex_electron_fuse.py
+!patch_codex_asar_autopaginate.py
+
+# Explicit sensitive/heavy exclusions.
+*.asar
+*.exe
+*.dll
+*.bak*
+*.sqlite
+*.sqlite-*
+*.db
+*.jsonl
+*.log
+*.lnk
+__pycache__/
+.omx/
+CodexDesktopPatched/
+asar-full-extract/
+debug-codex-sessions/
