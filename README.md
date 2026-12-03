@@ -1,5 +1,7 @@
 # Codex Desktop Windows Patcher
 
+[![License](https://img.shields.io/badge/license-MIT-10a37f?style=flat-square)](./LICENSE) [![Platform](https://img.shields.io/badge/platform-Windows-0078d4?style=flat-square)](#use)
+
 Patch a user-writable copy of Codex Desktop on Windows so project sidebar
 conversation history is not limited by the global recent-conversation window.
 
@@ -71,3 +73,7 @@ Remove-Item -Recurse -Force "$env:LOCALAPPDATA\OpenAI\CodexDesktopPatched"
   Codex data.
 - Treat this as a temporary workaround until Codex Desktop loads project-scoped
   history upstream.
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
