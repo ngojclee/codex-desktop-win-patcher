@@ -4,6 +4,7 @@
 
 !.gitignore
 !README.md
+!LICENSE
 !HANDOFF.md
 !Repatch-Codex.cmd
 !patch-codex-desktop-recent-window.ps1
